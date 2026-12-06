@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: gateway-service
-          image: gateway-service:local
+          image: gateway-service:v1
           imagePullPolicy: IfNotPresent
           ports:
             - name: http

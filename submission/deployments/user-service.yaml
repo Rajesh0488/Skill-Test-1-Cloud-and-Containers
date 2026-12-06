@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: user-service
-          image: user-service:local
+          image: user-service:v1
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
