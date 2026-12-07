@@ -118,3 +118,45 @@ The Service manifests are stored in the services/ directory:
 
 <img width="940" height="313" alt="image" src="https://github.com/user-attachments/assets/d1550221-06ac-4aa9-9055-01b50ebad8ba" />
 
+<img width="940" height="226" alt="image" src="https://github.com/user-attachments/assets/0974c870-41fd-4983-b042-8691757d4c0f" />
+
+<img width="940" height="161" alt="image" src="https://github.com/user-attachments/assets/036f8f0e-5d18-4ad0-b1fb-eb34185d8bb5" />
+
+<img width="940" height="182" alt="image" src="https://github.com/user-attachments/assets/ef37706c-9332-4d42-bca9-eb55da3774cf" />
+
+# Test the Gateway Using Port Forwarding
+
+In PowerShell terminal 1, forward local port `3003` to the Gateway Service:
+
+kubectl port-forward service/gateway-service 3003:3003 
+
+<img width="1108" height="256" alt="image" src="https://github.com/user-attachments/assets/e44edaf1-b573-434d-9452-bf488e1d6860" />
+
+<img width="869" height="188" alt="image" src="https://github.com/user-attachments/assets/c74c2424-fa3a-47f9-bc0c-4fdd4d434dbe" />
+
+<img width="940" height="178" alt="image" src="https://github.com/user-attachments/assets/0f6f7625-0873-4abd-88d8-9deb74554dbb" />
+
+<img width="940" height="160" alt="image" src="https://github.com/user-attachments/assets/eba35d89-6f67-46a2-99e5-5ccdc3b50e1a" />
+
+<img width="689" height="145" alt="image" src="https://github.com/user-attachments/assets/53006222-d8ac-4a27-951c-9f5f8dcb0613" />
+
+<img width="1054" height="294" alt="image" src="https://github.com/user-attachments/assets/571975a9-272d-4a3e-8d6c-539375076550" />
+
+<img width="630" height="200" alt="image" src="https://github.com/user-attachments/assets/46b832c9-cf83-42bc-9b38-8478f1eb9bff" />
+
+<img width="703" height="159" alt="image" src="https://github.com/user-attachments/assets/758b5bff-32b5-4598-8857-4d73e36c85a7" />
+
+<img width="795" height="186" alt="image" src="https://github.com/user-attachments/assets/51c2034d-acf4-4e18-af7d-1299a3a8de8b" />
+
+# Ingress Test
+
+<img width="940" height="138" alt="image" src="https://github.com/user-attachments/assets/d57fa22a-04d2-4f00-a87f-6319a2cd690f" />
+
+<img width="940" height="71" alt="image" src="https://github.com/user-attachments/assets/85a00de2-fc03-4985-bce2-6514aed9ad60" />
+
+<img width="940" height="153" alt="image" src="https://github.com/user-attachments/assets/f2a6be4c-6d54-4075-ab31-ad7b17c8e1f4" />
+
+# Cleanup
+
+
+
