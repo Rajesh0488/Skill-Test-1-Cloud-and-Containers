@@ -156,7 +156,12 @@ kubectl port-forward service/gateway-service 3003:3003
 
 <img width="940" height="153" alt="image" src="https://github.com/user-attachments/assets/f2a6be4c-6d54-4075-ab31-ad7b17c8e1f4" />
 
+<img width="1104" height="81" alt="image" src="https://github.com/user-attachments/assets/c6bb9289-439b-44a4-8593-b61c8ce5b72a" />
+
 # Cleanup
+
+<img width="655" height="125" alt="image" src="https://github.com/user-attachments/assets/5f71b946-d2d8-4b0b-a44d-9ebb33890717" />
+
 
 
 
